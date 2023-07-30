@@ -1,4 +1,4 @@
-# Side Bar Menu
+# Menu
 Welcome to the HTML wiki!
 
 *
